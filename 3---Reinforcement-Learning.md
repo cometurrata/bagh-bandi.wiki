@@ -11,8 +11,8 @@ Feedback = Reward = Reinforcement
 In "classic" Machine Learning, Deep Learning (or otherwise) agents have complete model of environment (search) and know the reward function (domain specific heuristic). RL agents assume no prior knowledge of either the environment or the reward function.
 
 Consider 2 types of agents :
-utility-based agent => learns a utility function on states. must have model of environment (must know to what state which action will lead)
-Q-learning agent => learns action-utility function (Q-function) that gives expected utility of an action on a state. compare expected utility of a given state (doesn't need model of environment)
+- utility-based agent => learns a utility function on states. must have model of environment (must know to what state which action will lead)
+- Q-learning agent => learns action-utility function (Q-function) that gives expected utility of an action on a state. compare expected utility of a given state (doesn't need model of environment)
 
 
 # Passive Learning
