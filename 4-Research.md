@@ -12,12 +12,12 @@ _TO BE CONTINUED_
 
 ## Bibliography
 
-[Alpha Zero paper (2017)](https://arxiv.org/pdf/1712.01815.pdf)
+* [Alpha Zero paper (2017)](https://arxiv.org/pdf/1712.01815.pdf)
 
 # Deep Q-Learning
 
 _TO BE CONTINUED_
 
 ## Bibliography
-[Article on implementation](https://towardsdatascience.com/how-to-teach-an-ai-to-play-games-deep-reinforcement-learning-28f9b920440a)
-[Andrew NG Stanford course on RL](http://cs229.stanford.edu/notes/cs229-notes12.pdf)
+* [Article on implementation](https://towardsdatascience.com/how-to-teach-an-ai-to-play-games-deep-reinforcement-learning-28f9b920440a)
+* [Andrew NG Stanford course on RL](http://cs229.stanford.edu/notes/cs229-notes12.pdf)
