@@ -20,17 +20,17 @@ Policy is fixed. Agent only need to learn the utilities of states (can also invo
 
 **Direct Utility Estimation** = reward-to-go => expected total reward for each state. At limit it will converge to true expectation for each state. in this case direct utility estimation is an instance of supervised learning. converges slowly because doesn't take into dependence between utilities.
 
-Adaptative Dynamic Programming  (**ADP**) => plug learned transition model and observed rewards into Bellman's equation (utility function). Here, agent limited by its ability to learn transition model ie highly dependant on space size.
+1. Adaptative Dynamic Programming  (**ADP**) => plug learned transition model and observed rewards into Bellman's equation (utility function). Here, agent limited by its ability to learn transition model ie highly dependant on space size.
 
-Temporal Difference (**TD**) => plug only rewards and adjust utilities of state with only observed successor. Much less computationally expensive than ADP. 
+1. Temporal Difference (**TD**) => plug only rewards and adjust utilities of state with only observed successor. Much less computationally expensive than ADP. 
 
 
 # Active Learning
 Agent must additionally learn policy => learn complete model with outcome probabilities for all actions rather than just model for fixed policy. This leads to the problem of the greedy agent and the opposition exploration != exploitation (greedy). 
 
-**ADP** => you can alter utility to create exploration function u+ = f(u,n) (n number of time action tried in state).
+1. **ADP** => you can alter utility to create exploration function u+ = f(u,n) (n number of time action tried in state).
 
-**TD** => Q-learning. Q-learning learns action-utility instead of utilities : u(s)=max(Q(s,a)). Q-learning is model free in the sense that it doesnt need transition model for learning (like passive learning with ADP) or action selection (like passive learning with TD => policy).
+1. **TD** => Q-learning. Q-learning learns action-utility instead of utilities : u(s)=max(Q(s,a)). Q-learning is model free in the sense that it doesnt need transition model for learning (like passive learning with ADP) or action selection (like passive learning with TD => policy).
 
 For more complex environments advantage often goes towards knowledge based approaches
 
